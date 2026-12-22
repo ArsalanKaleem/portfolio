@@ -54,7 +54,8 @@
 
 ## ✦ Overview
 
-A premium, Awwwards-leaning personal portfolio for **Arsalan Kaleem**, a Flutter &amp; AI developer.
+A premium, Awwwards-leaning personal portfolio for **Arsalan Kaleem**, a researcher in AI safety,
+low-resource NLP and geospatial data. Papers and open datasets lead the page; apps follow.
 The whole site lives in **one self-contained HTML file** — no framework, no bundler, no install.
 Open it in a browser and it just runs; the animation libraries are vendored inline, so it works
 offline and never breaks from a CDN change.
@@ -269,7 +270,7 @@ no build step.
 
 ## 📬 Contact
 
-**Arsalan Kaleem** — Flutter &amp; AI Developer · Shikarpur, Pakistan
+**Arsalan Kaleem** — AI Safety, NLP &amp; Geospatial Researcher · Shikarpur, Pakistan
 
 - 🌐 Website — `https://arsalankaleem.github.io/portfolio/`
 - ✉️ Email — `arsalanabbasi.here@gmail.com`

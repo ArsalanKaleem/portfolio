@@ -4,6 +4,23 @@ All notable changes to this project are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.0] — 2026-12-23
+### Changed
+- **Research first** — publications now follow the hero; About, Skills and Apps come after.
+- Eight papers grouped by theme, each with its main result shown as a figure.
+- The intro is shorter, plays once per session, and is skipped on direct links.
+- Hero, About, footer and SEO text rewritten around research.
+
+### Added
+- **Data & models** section: seven datasets, two models and `sindhinorm`, with size and licence.
+- Structured data for the profile, papers and datasets; `robots.txt` and `sitemap.xml`.
+- Skip link, and a readable page when JavaScript is off.
+- Two arXiv papers and the Sindhi/Urdu tokenization preprint.
+
+### Fixed
+- ORCID and Zenodo links pointed at owner-only pages.
+- The dead Resume link is now a CV request by email.
+
 ## [2.1.0] — 2026-06-30
 ### Added
 - **Theme-aware portrait** — separate photo for light and dark mode, cross-fading on theme switch.
