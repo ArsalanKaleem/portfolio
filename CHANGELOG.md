@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 - **Data & models** section: seven datasets, two models and `sindhinorm`, with size and licence.
-- Structured data for the profile, papers and datasets; `robots.txt` and `sitemap.xml`.
+- Structured data for the profile, papers and datasets, and a `sitemap.xml`.
 - Skip link, and a readable page when JavaScript is off.
 - Two arXiv papers and the Sindhi/Urdu tokenization preprint.
 
